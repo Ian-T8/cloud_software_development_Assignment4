@@ -15,7 +15,7 @@ CORS(app, resources={
     }
 })
 
-model_directory = "D:\\College Work\\Fall 2026\\Cloud Software\\Assignments\\Assignment4.keras"
+model_directory = "Assignment4.keras"
 model = load_model(model_directory)
 
 img_height = 256
