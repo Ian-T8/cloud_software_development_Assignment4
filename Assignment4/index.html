@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Classification</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header class="title">
+        <h1>Cat or Dog?</h1>
+    </header>
+    <br>
+    <section class="divider">
+        <p><strong>Animal Classifier:</strong> Choose an image to upload to the model and it will predict if the animal is a cat or a dog.</p>
+    </section>
+    <br>
+    <div>
+       
+        <form class="divider" id="userImageForm" action="" method="post">
+            <img id="previewImg" alt="User image" hidden style="max-width: 256px; max-height: 256px; margin-top: 10px;">
+            <br>
+            <label for="userImg"><b>Choose an image to upload:</label>
+            <br>
+            <input type="file" id="userImg" accept="image/jpeg" >
+            <br><br>
+            <button class="btn" type="submit">Upload Image</button>
+        </form>
+    </div>
+    <div>
+         <p class="response" id="message" hidden></p>
+    </div>
+</body>
+</html>

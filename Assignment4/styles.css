@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(98, 151, 221);
+    color: rgb(236, 235, 235);
+    margin: 0px;
+    padding: 12px;
+}
+
+.title{
+    text-align: center;
+    background-color: rgb(8, 73, 148);
+    padding: 4px;
+    border-radius: 4px;
+    border: 2px solid rgb(206, 205, 205);
+}
+
+.btn{
+    background-color: rgb(8, 73, 148);
+    padding: 8px;
+    border-radius: 20px;
+    border-width: 3px;
+    border-color: rgb(80, 142, 223);
+    color: rgb(236, 235, 235);
+}
+
+.divider{
+    background-color: rgb(8, 73, 148);
+    padding: 4px;
+    border-radius: 4px;
+    border: 2px solid rgb(206, 205, 205);
+
+    img{
+        border: 2px solid rgb(206, 205, 205)
+    }
+}
+
+.response{
+    border: 2px solid rgb(206, 205, 205);
+    background-color: rgb(8, 73, 148);
+    padding: 4px;
+    border-radius: 4px;
+}
